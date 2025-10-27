@@ -1,0 +1,25 @@
+{
+  "API_KEY": "2ahVuJmjZ12P1VtYdZfbW8G8Id5WCuPqXsNJLm4DSEksLXulOROqDEQmgXMVhmxz",
+  "API_SECRET": "qgLEznBaDCGOGv9SsiMUHGAzg0Me7fu7MVR7ot7Q10qyqSUtVzQf4tt06pa9hUG0",
+  "TELEGRAM_TOKEN": "7599071763:AAFzQSlPo-QHfRXIoRthzQ8uSeNI9egraeo",
+  "TELEGRAM_CHAT_ID": "721086066",
+
+  "SIMULATE": false,
+  "CHECK_INTERVAL": 60,
+  "MIN_USDT_TO_TRADE": 5.0,
+  "FEE_RATE": 0.001,
+  "MAX_DRAWDOWN": 0.15,
+
+  "COINS": {
+    "SOL/USDT": {
+      "step": 0.025,
+      "levels": 6,
+      "alloc": 0.55
+    },
+    "DOGE/USDT": {
+      "step": 0.03,
+      "levels": 6,
+      "alloc": 0.45
+    }
+  }
+}
